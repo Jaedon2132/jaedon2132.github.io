@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>An Investigation into White Collar Investigations — Exhibit A</title>
+  <meta name="description" content="A daily briefing on DOJ investigations, congressional oversight and executive-branch developments, built for the white collar practice.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=11">
+</head>
+<body>
+<header class="docket">
+  <div class="wrap">
+    <a class="label" href="index.html">Case File No. 2027-JAA</a>
+    <nav class="label" aria-label="Pages">
+      <a href="index.html">Profile</a>
+      <a href="exhibits.html" aria-current="page">Exhibits</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <a class="label back" href="exhibits.html">← Index of exhibits</a>
+  <div class="exhibit-head">
+    <div class="top">
+      <span class="sticker" aria-hidden="true"><small>Exhibit</small><b>A</b></span>
+      <span class="label">Exhibit A · Scheduled Claude task</span>
+    </div>
+    <h1>An Investigation into White Collar Investigations</h1>
+    <p class="deck">A daily briefing on DOJ investigations, congressional oversight and executive-branch developments, built for the white collar practice.</p>
+    <a class="btn primary jump" href="#archive">Browse the archive ↓</a>
+  </div>
+  <dl class="meta">
+    <div><dt class="label">Built with</dt><dd>Claude scheduled task</dd></div>
+    <div><dt class="label">Output</dt><dd>Daily HTML briefing</dd></div>
+    <div><dt class="label">Tested</dt><dd>3 daily runs, every link and date checked</dd></div>
+    <div><dt class="label">For</dt><dd>Me, and a white collar practice group</dd></div>
+  </dl>
+
+  <div class="layout">
+    <div>
+      <figure class="evidence">
+        <button type="button" data-zoom="assets/a.jpg" aria-label="Enlarge screenshot">
+          <span class="clip" aria-hidden="true"></span>
+          <img src="assets/a.jpg" alt="The daily briefing for Friday, November 13, 2026, laid out like a newspaper front page with DOJ, agency and quiet-area columns." width="1600" height="1350">
+        </button>
+        <figcaption class="label">Fig. A-1 · The briefing for November 13, 2026: three developments, two quiet areas. Tap to enlarge.</figcaption>
+      </figure>
+
+      <div class="tabs">
+        <div role="tablist" aria-label="Sections of Exhibit A">
+          <button role="tab" id="tab-summary" aria-controls="summary" aria-selected="false">Summary</button>
+          <button role="tab" id="tab-problem" aria-controls="problem" aria-selected="false">The Problem</button>
+          <button role="tab" id="tab-built" aria-controls="built" aria-selected="false">What I Built</button>
+          <button role="tab" id="tab-tested" aria-controls="tested" aria-selected="false">How I Tested It</button>
+          <button role="tab" id="tab-changed" aria-controls="changed" aria-selected="false">What I Changed</button>
+          <button role="tab" id="tab-limits" aria-controls="limits" aria-selected="false" class="limits-tab">Limits &amp; Supervision</button>
+          <button role="tab" id="tab-shows" aria-controls="shows" aria-selected="false">What This Shows</button>
+        </div>
+        <section class="panel" role="tabpanel" id="summary" aria-labelledby="tab-summary" tabindex="0">
+          <h2>Summary</h2>
+          <p class="brief">A daily briefing that keeps me current on white collar and congressional investigations, so I don’t start at a firm as a blank slate.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>The project is a daily briefing that provides updates on new developments within the space and realm of white collar and congressional investigations matters. Such a project was intended to keep me, an aspiring BigLaw White Collar &amp; Congressional Investigations associate, updated on things that I should know for context purposes so that I am not essentially a blank slate when I start at a firm. However, it is also a resource that could be used not just for me but the practice group in general.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="problem" aria-labelledby="tab-problem" tabindex="0">
+          <h2>The Problem</h2>
+          <p class="brief">White collar work rises and falls with the administration’s enforcement priorities, and I wasn’t keeping up with them.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>Lawyers that practice within the realm of white collar space operate within the ebbs and flows of the priorities of the administration. If the president and DOJ would like to curtail enforcement of statutes like the FCPA (Foreign Corrupt Practices Act), then BigLaw associates may see a dip in regulatory advising. Conversely, if they would like to up enforcement then BigLaw associates would see a major spike in regulatory advising but perhaps litigation. Therefore, an associate should stay current on what is ongoing in the executive and legislative branches regarding oversight. I personally failed to keep up with those updates before this briefing.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="built" aria-labelledby="tab-built" tabindex="0">
+          <h2>What I Built</h2>
+          <p class="brief">A scheduled Claude task that checks official sources first, dates each item by when the event happened, and says so when nothing significant occurred.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>I used Claude to build a scheduled task that provides me with a daily update on DOJ investigations, Congressional oversight matters, and a slew of other legislative and executive branch matters that affect the lives of potential clients. It is set to prioritize press releases from the DOJ Office of Public Affairs, Congress.gov and official committee materials, Global Investigations Review, and Law360. The rules that I provided that matter the most is for the AI to verify the date of the underlying event, not merely the article’s publication date and if nothing significant occurred, I asked it to say so rather than filling space, for concision purposes.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="tested" aria-labelledby="tab-tested" tabindex="0">
+          <h2>How I Tested It</h2>
+          <p class="brief">Over three daily runs I opened every link and checked every date. Every item was supported and correctly dated.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>Over three daily runs, I opened every link and checked every date. Out of all of the items, they were all fully supported, and the dates were correct which I believe was a byproduct of the instructions that I gave it explicitly.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="changed" aria-labelledby="tab-changed" tabindex="0">
+          <h2>What I Changed</h2>
+          <p class="brief">Early runs didn’t follow the HTML layout I wanted, so I revised the instructions.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>The issue with my runs is that they did not originally abide by the formatted HTML graphic that I wanted so I needed to edit the instructions.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="limits" aria-labelledby="tab-limits" tabindex="0">
+          <h2>Limits &amp; Supervision</h2>
+          <span class="stamp">Human review required</span>
+          <p class="brief">The briefing reports developments. Deciding what they mean for a client is my job.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>I wouldn’t trust the briefing to predict strategies or tell me what a development means for a particular client. It should just give me the updates and then I use my own legal judgment to determine its implications.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="shows" aria-labelledby="tab-shows" tabindex="0">
+          <h2>What This Shows</h2>
+          <p class="brief">Fixed rules (official sources, links read before use, uncertain dates left out) and a practitioner-focused “Why it matters” line on every item.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>I built the briefing on fixed rules: official sources first, every link opened and read before it goes in, and items with an uncertain date left out. Each item is dated by when the underlying event happened, not when it was reported, so the window means something. Every item ends with a “Why it matters” line written for practitioners: what the FTC’s probe means for CID responses and litigation holds on safety-testing records, or how DOJ’s misconduct complaint against the Minnesota bench sets up recusal fights.</p>
+            </div>
+          </details>
+        </section>
+      </div>
+    </div>
+
+    <aside>
+      <div class="card">
+        <p class="label">The tool</p>
+        <h2>An Investigation into White Collar Investigations</h2>
+        <p>The full briefing for Friday, November 13, 2026, exactly as the task produced it.</p>
+        <a class="btn primary" href="briefings/2026-11-13.html">Read a sample briefing →</a>
+      </div>
+      <div class="note">
+        <span class="label">Counsel’s note · Limits</span>Reports developments. It doesn’t predict strategy or tell me what an update means for a client.
+      </div>
+    </aside>
+  </div>
+
+  <section class="feature" id="archive" aria-labelledby="archive-h">
+    <div class="feature-head">
+      <p class="label">Interactive · From the archive</p>
+      <h2 id="archive-h">Six mornings of the briefing</h2>
+      <p>Six briefings from October and November, exactly as they were delivered. Compare a busy morning (Oct 30, four developments) with a quiet one (Nov 5, a single item).</p>
+    </div>
+    <div class="archive">
+      <div class="days" role="group" aria-label="Briefing dates"><button type="button" class="day" data-src="briefings/2026-10-21.html" aria-pressed="false"><span class="d">Oct 21</span><span class="n">2 items · 1 quiet</span></button><button type="button" class="day" data-src="briefings/2026-10-30.html" aria-pressed="false"><span class="d">Oct 30</span><span class="n">4 items · 0 quiet</span></button><button type="button" class="day" data-src="briefings/2026-11-05.html" aria-pressed="false"><span class="d">Nov 5</span><span class="n">1 item · 3 quiet</span></button><button type="button" class="day" data-src="briefings/2026-11-13.html" aria-pressed="true"><span class="d">Nov 13</span><span class="n">3 items · 2 quiet</span></button><button type="button" class="day" data-src="briefings/2026-11-20.html" aria-pressed="false"><span class="d">Nov 20</span><span class="n">2 items · 1 quiet</span></button><button type="button" class="day" data-src="briefings/2026-11-25.html" aria-pressed="false"><span class="d">Nov 25</span><span class="n">3 items · 2 quiet</span></button></div>
+      <div class="viewer">
+        <iframe title="Daily briefing" src="briefings/2026-11-13.html" loading="lazy"></iframe>
+      </div>
+      <p class="label viewer-foot"><a class="open-full" href="briefings/2026-11-13.html">Open this briefing full page ↗</a></p>
+    </div>
+  </section>
+  <nav class="pager" aria-label="More exhibits">
+    <a href="exhibits.html"><span class="label">← All exhibits</span><span class="t">Index of exhibits</span></a>
+    <a class="next" href="editors-second-read.html"><span class="label">Exhibit B →</span><span class="t">Editor’s Second Read</span></a>
+  </nav>
+</main>
+
+<dialog class="lightbox" aria-label="Screenshot">
+  <form method="dialog"><button class="btn">Close ×</button></form>
+  <img src="" alt="">
+</dialog>
+
+<footer>
+  <div class="wrap label">
+    <span>Prepared by Jaedon A. Arnasalam</span>
+    <a href="exhibits.html">Return to index of exhibits</a>
+  </div>
+</footer>
+<script src="exhibit.js?v=2"></script>
+<script src="site.js?v=2"></script>
+</body>
+</html>

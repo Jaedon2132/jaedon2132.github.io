@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpendSense — Exhibit C</title>
+  <meta name="description" content="A budgeting app that installs on my phone and turns a monthly budget into one number: what I can spend today.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=11">
+</head>
+<body>
+<header class="docket">
+  <div class="wrap">
+    <a class="label" href="index.html">Case File No. 2027-JAA</a>
+    <nav class="label" aria-label="Pages">
+      <a href="index.html">Profile</a>
+      <a href="exhibits.html" aria-current="page">Exhibits</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <a class="label back" href="exhibits.html">← Index of exhibits</a>
+  <div class="exhibit-head">
+    <div class="top">
+      <span class="sticker" aria-hidden="true"><small>Exhibit</small><b>C</b></span>
+      <span class="label">Exhibit C · Installable web app</span>
+    </div>
+    <h1>SpendSense</h1>
+    <p class="deck">A budgeting app that installs on my phone and turns a monthly budget into one number: what I can spend today.</p>
+    <a class="btn primary jump" href="#try-it">Try the calculator ↓</a>
+  </div>
+  <dl class="meta">
+    <div><dt class="label">Built with</dt><dd>Claude Code</dd></div>
+    <div><dt class="label">Hosted on</dt><dd>GitHub Pages</dd></div>
+    <div><dt class="label">Tested</dt><dd>Real purchases, Nov 22–25</dd></div>
+    <div><dt class="label">Works</dt><dd>Offline, from the home screen</dd></div>
+  </dl>
+
+  <div class="layout">
+    <div>
+      <figure class="evidence phone">
+        <button type="button" data-zoom="assets/c.jpg" aria-label="Enlarge screenshot">
+          <span class="clip" aria-hidden="true"></span>
+          <img src="assets/c.jpg" alt="SpendSense on an iPhone: You can spend today $154.04, with $1,179.23 left this month and 6 days left." width="895" height="1394">
+        </button>
+        <figcaption class="label">Fig. C-1 · Wednesday, November 25: $154.04 left for the day, with the new “When?” option. Tap to enlarge.</figcaption>
+      </figure>
+
+      <div class="tabs">
+        <div role="tablist" aria-label="Sections of Exhibit C">
+          <button role="tab" id="tab-summary" aria-controls="summary" aria-selected="false">Summary</button>
+          <button role="tab" id="tab-problem" aria-controls="problem" aria-selected="false">The Problem</button>
+          <button role="tab" id="tab-built" aria-controls="built" aria-selected="false">What I Built</button>
+          <button role="tab" id="tab-tested" aria-controls="tested" aria-selected="false">How I Tested It</button>
+          <button role="tab" id="tab-changed" aria-controls="changed" aria-selected="false">What I Changed</button>
+          <button role="tab" id="tab-limits" aria-controls="limits" aria-selected="false" class="limits-tab">Limits &amp; Supervision</button>
+          <button role="tab" id="tab-shows" aria-controls="shows" aria-selected="false">What This Shows</button>
+        </div>
+        <section class="panel" role="tabpanel" id="summary" aria-labelledby="tab-summary" tabindex="0">
+          <h2>Summary</h2>
+          <p class="brief">Enter a budget, fixed expenses and savings goals, and SpendSense tells you what you can spend today, adjusting after every purchase.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>The project is SpendSense, a budgeting web app that installs on my phone and opens from its own home-screen icon like any other app. You enter your monthly budget, fixed expenses and savings goals, and it calculates exactly how much you can spend today. Each time you record a purchase, it adjusts your remaining daily allowance based on how much money and how many days are left in the month. I built it for my own daily use, but anyone trying to stay within a monthly budget could use it without instructions.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="problem" aria-labelledby="tab-problem" tabindex="0">
+          <h2>The Problem</h2>
+          <p class="brief">A monthly budget doesn’t tell me whether I can afford lunch today. I needed one daily number.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>A monthly budget is easy to set and hard to follow day to day. Knowing I have a certain amount for the month doesn’t tell me whether I can afford lunch today, especially after rent and savings come out. Without a daily number, it’s easy to overspend early in the month and come up short at the end. I needed something that turns the monthly picture into one figure I can check before a purchase.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="built" aria-labelledby="tab-built" tabindex="0">
+          <h2>What I Built</h2>
+          <p class="brief">An installable, offline web app built with Claude Code. One rule: what’s left after fixed costs, savings and spending, divided by the days left.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>I used Claude Code to build SpendSense as an installable web app hosted on GitHub Pages. It saves my data between uses, works without an internet connection, calculates my allowance from my own inputs, and charts my spending history. The core rule is simple: take the monthly budget, subtract fixed expenses, savings goals and what’s already been spent, then divide by the days left in the month. For example, $3,000 minus $1,200 rent and $300 savings leaves $1,500. Spread over the 9 days left in November, that’s $166.67 for today. When I record a purchase, today’s remaining amount drops and the allowance for the rest of the month is recalculated.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="tested" aria-labelledby="tab-tested" tabindex="0">
+          <h2>How I Tested It</h2>
+          <p class="brief">Claude Code tested it at phone size, then I used it for four days with real purchases and checked the math by hand.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>Claude Code first ran the app at phone size. It set up a budget, recorded a purchase, and checked the History chart, how overspending is handled, whether data survived a reload, and offline caching. I then used it myself from November 22 to 25 with real purchases: a $150 potluck contribution, $49.77 on coffee, Dig Inn and tea, $150 on groceries, and $51 on a quesadilla, peach cobbler and a latte. I checked the math by hand, and the daily allowance adjusted correctly after each entry.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="changed" aria-labelledby="tab-changed" tabindex="0">
+          <h2>What I Changed</h2>
+          <p class="brief">Real use led to three changes: better contrast, a cream, ivory and pastel green palette, and a way to backdate purchases.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>Daily use turned up problems that the first build didn’t show. The first version had a brown background with light lettering, which was hard to read on my phone, so I had Claude Code fix it. I then restyled it in cream, ivory and pastel green to make it feel like mine. Finally, when I missed logging on November 24, I realized there was no way to backdate an entry. I had Claude Code add a “When?” option to the purchase form with Today, Yesterday and Earlier day.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="limits" aria-labelledby="tab-limits" tabindex="0">
+          <h2>Limits &amp; Supervision</h2>
+          <span class="stamp">Human review required</span>
+          <p class="brief">It doesn’t connect to my bank, it isn’t financial advice, and the data lives only on my phone.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>SpendSense is only as accurate as what I enter. It doesn’t connect to my bank, so a purchase I forget to log isn’t counted. It’s a calculator, not financial advice: it tells me what fits my budget, not whether my budget or savings goals are sensible. My data is stored only on my phone, so deleting the app from the home screen erases it.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="shows" aria-labelledby="tab-shows" tabindex="0">
+          <h2>What This Shows</h2>
+          <p class="brief">Using the app every day mattered as much as building it. My own use was the test.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>I built SpendSense on a fixed rule: one daily number, recalculated from my own inputs every time I spend. Using it every day mattered as much as building it. The readability problem, the design change and the backdating feature all came from real use, not from the first set of instructions. The app improved because I treated my own use as the test.</p>
+            </div>
+          </details>
+        </section>
+      </div>
+    </div>
+
+    <aside>
+      <div class="card">
+        <p class="label">The tool</p>
+        <h2>SpendSense</h2>
+        <p>Open it on your phone and add it to your home screen.</p>
+        <a class="btn primary" href="https://jaedon2132.github.io/spendsense/" target="_blank" rel="noopener">Open SpendSense →</a>
+      </div>
+      <div class="note">
+        <span class="label">Counsel’s note · Limits</span>A calculator, not financial advice. Only as accurate as what I log.
+      </div>
+    </aside>
+  </div>
+
+  <section class="feature" id="try-it" aria-labelledby="calc-h">
+    <div class="feature-head">
+      <p class="label">Interactive · Try the calculator</p>
+      <h2 id="calc-h">What can you spend today?</h2>
+      <p>This runs SpendSense’s core rule with your own numbers. It starts with the example from my entry. Nothing you type is saved or sent anywhere.</p>
+    </div>
+    <form class="calc" data-calc onsubmit="return false">
+      <div class="calc-in">
+        <label class="fld"><span class="label">Monthly budget</span><span class="money"><span aria-hidden="true">$</span><input inputmode="decimal" name="budget" value="3000" autocomplete="off"></span></label>
+        <label class="fld"><span class="label">Fixed expenses</span><span class="money"><span aria-hidden="true">$</span><input inputmode="decimal" name="fixed" value="1200" autocomplete="off"></span><small>Rent, bills</small></label>
+        <label class="fld"><span class="label">Savings goal</span><span class="money"><span aria-hidden="true">$</span><input inputmode="decimal" name="savings" value="300" autocomplete="off"></span></label>
+        <label class="fld"><span class="label">Already spent this month</span><span class="money"><span aria-hidden="true">$</span><input inputmode="decimal" name="spent" value="0" autocomplete="off"></span><small>Before today</small></label>
+        <label class="fld"><span class="label">Days left, including today: <b data-days-out>9</b></span>
+          <input type="range" name="days" min="1" max="31" value="9"></label>
+        <label class="fld"><span class="label">Spent so far today</span><span class="money"><span aria-hidden="true">$</span><input inputmode="decimal" name="today" value="0" autocomplete="off"></span><small>Try logging a lunch</small></label>
+      </div>
+      <div class="calc-out ledger" aria-live="polite">
+        <div class="row"><span>Monthly budget</span><span data-o="budget"></span></div>
+        <div class="row"><span>− Fixed expenses</span><span data-o="fixed"></span></div>
+        <div class="row"><span>− Savings goal</span><span data-o="savings"></span></div>
+        <div class="row"><span>− Already spent</span><span data-o="spent"></span></div>
+        <div class="row"><span>= Left this month</span><span data-o="left"></span></div>
+        <div class="row"><span>÷ Days left</span><span data-o="days"></span></div>
+        <div class="row total"><span>Today’s allowance</span><span data-o="allow"></span></div>
+        <div class="big">
+          <span class="label">You can still spend today</span>
+          <b data-o="remain"></b>
+          <span class="label" data-o="tomorrow"></span>
+        </div>
+        <p class="over" data-o="warn" hidden></p>
+      </div>
+    </form>
+  </section>
+  <nav class="pager" aria-label="More exhibits">
+    <a href="editors-second-read.html"><span class="label">← Exhibit B</span><span class="t">Editor’s Second Read</span></a>
+    <a class="next" href="contact.html"><span class="label">Contact →</span><span class="t">Get in touch</span></a>
+  </nav>
+</main>
+
+<dialog class="lightbox" aria-label="Screenshot">
+  <form method="dialog"><button class="btn">Close ×</button></form>
+  <img src="" alt="">
+</dialog>
+
+<footer>
+  <div class="wrap label">
+    <span>Prepared by Jaedon A. Arnasalam</span>
+    <a href="exhibits.html">Return to index of exhibits</a>
+  </div>
+</footer>
+<script src="exhibit.js?v=2"></script>
+<script src="site.js?v=2"></script>
+</body>
+</html>

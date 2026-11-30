@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Editor’s Second Read — Exhibit B</title>
+  <meta name="description" content="An AI-assisted tool that checks whether law review authors meaningfully responded to an editor’s substantive feedback.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=11">
+</head>
+<body>
+<header class="docket">
+  <div class="wrap">
+    <a class="label" href="index.html">Case File No. 2027-JAA</a>
+    <nav class="label" aria-label="Pages">
+      <a href="index.html">Profile</a>
+      <a href="exhibits.html" aria-current="page">Exhibits</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <a class="label back" href="exhibits.html">← Index of exhibits</a>
+  <div class="exhibit-head">
+    <div class="top">
+      <span class="sticker" aria-hidden="true"><small>Exhibit</small><b>B</b></span>
+      <span class="label">Exhibit B · Editorial review tool</span>
+    </div>
+    <h1>Editor’s Second Read</h1>
+    <p class="deck">An AI-assisted tool that checks whether law review authors meaningfully responded to an editor’s substantive feedback.</p>
+    <a class="btn primary jump" href="#make-the-call">Make the call ↓</a>
+  </div>
+  <dl class="meta">
+    <div><dt class="label">Built with</dt><dd>Claude</dd></div>
+    <div><dt class="label">Used at</dt><dd>Howard Human &amp; Civil Rights Law Review</dd></div>
+    <div><dt class="label">Tested</dt><dd>6 scenarios, 6 correct</dd></div>
+    <div><dt class="label">Compares</dt><dd>Original, feedback, revision</dd></div>
+  </dl>
+
+  <div class="layout">
+    <div>
+      <figure class="evidence">
+        <button type="button" data-zoom="assets/b.jpg" aria-label="Enlarge screenshot">
+          <span class="clip" aria-hidden="true"></span>
+          <img src="assets/b.jpg" alt="The review tool: an original passage on the left and a compliance report on the right classifying the revision as Partially Addressed." width="1600" height="1134">
+        </button>
+        <figcaption class="label">Fig. B-1 · A revision rated Partially Addressed, with the eight editorial concerns listed. Tap to enlarge.</figcaption>
+      </figure>
+
+      <div class="tabs">
+        <div role="tablist" aria-label="Sections of Exhibit B">
+          <button role="tab" id="tab-summary" aria-controls="summary" aria-selected="false">Summary</button>
+          <button role="tab" id="tab-problem" aria-controls="problem" aria-selected="false">The Problem</button>
+          <button role="tab" id="tab-built" aria-controls="built" aria-selected="false">What I Built</button>
+          <button role="tab" id="tab-tested" aria-controls="tested" aria-selected="false">How I Tested It</button>
+          <button role="tab" id="tab-changed" aria-controls="changed" aria-selected="false">What I Changed</button>
+          <button role="tab" id="tab-limits" aria-controls="limits" aria-selected="false" class="limits-tab">Limits &amp; Supervision</button>
+          <button role="tab" id="tab-shows" aria-controls="shows" aria-selected="false">What This Shows</button>
+        </div>
+        <section class="panel" role="tabpanel" id="summary" aria-labelledby="tab-summary" tabindex="0">
+          <h2>Summary</h2>
+          <p class="brief">A tool that compares the original passage, the editor’s comments and the revision, to make revision review faster without replacing editorial judgment.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>I developed an AI-assisted editorial review tool designed to help student journal editors determine whether authors meaningfully respond to substantive feedback. The tool compares an original passage, the editor’s comments, and the author’s revised passage. Its purpose is to make revision review more efficient without replacing editorial judgment.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="problem" aria-labelledby="tab-problem" tabindex="0">
+          <h2>The Problem</h2>
+          <p class="brief">Comparing drafts against prior feedback takes time, and a longer or more polished passage isn’t proof the author engaged with the concern.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>As Executive Notes &amp; Comments Editor of the Howard Human &amp; Civil Rights Law Review, I review student revisions to ensure that authors have addressed the concerns raised during editing. This requires comparing multiple drafts against prior feedback, which becomes time-consuming when reviewing several submissions throughout the semester. More importantly, identifying changes in wording is not enough. A longer or more polished passage does not necessarily demonstrate meaningful engagement with an editor’s concerns.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="built" aria-labelledby="tab-built" tabindex="0">
+          <h2>What I Built</h2>
+          <p class="brief">The tool sorts each editorial concern into one of four classifications and shows its reasoning.</p>
+          <ul class="chips" aria-label="Classifications"><li>Addressed</li><li>Partially Addressed</li><li>Not Addressed</li><li>Requires Human Judgment</li></ul>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>I built an AI tool that evaluates revisions against the specific requests contained in editorial feedback. It classifies each concern as Addressed, Partially Addressed, Not Addressed, or Requires Human Judgment. It also identifies what changed, evaluates whether those changes are substantive, provides supporting language from the revised passage, and flags remaining concerns and recommended next steps.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="tested" aria-labelledby="tab-tested" tabindex="0">
+          <h2>How I Tested It</h2>
+          <p class="brief">Six scenarios, from vague feedback to missing authority, each with an expected result. The tool got all six right.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>I tested the tool using six scenarios involving different types of editorial feedback. These included requests for additional legal analysis, identification of specific deficiencies, narrowing an argument, addressing counterarguments, responding to vague feedback, and providing supporting legal authority. Each scenario included an original passage, editorial feedback, a revised passage, and an expected result. The tool produced the correct classification in all six test cases.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="changed" aria-labelledby="tab-changed" tabindex="0">
+          <h2>What I Changed</h2>
+          <p class="brief">I refined how it handles ambiguous feedback and stopped it from treating an unverified citation as proof of support.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>All I changed was to refine its treatment of ambiguous feedback and add safeguards against treating an unverified legal citation as proof that an author had adequately supported a proposition.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="limits" aria-labelledby="tab-limits" tabindex="0">
+          <h2>Limits &amp; Supervision</h2>
+          <span class="stamp">Human review required</span>
+          <p class="brief">It judges only the passages and feedback it’s given. Editors still verify the law and make the final call.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>The tool does not independently verify legal authorities, determine whether a citation is authentic, or establish whether an author’s legal analysis is correct. Its assessment is limited to the passages and feedback supplied. Editors must independently verify legal claims, evaluate the broader context of each note, and make final decisions about publication readiness. The tool supports editorial review; it does not replace it.</p>
+            </div>
+          </details>
+        </section>
+        <section class="panel" role="tabpanel" id="shows" aria-labelledby="tab-shows" tabindex="0">
+          <h2>What This Shows</h2>
+          <p class="brief">Spotting an operational problem, building a practical fix and measuring it against defined expectations, with human oversight built in.</p>
+          <details>
+            <summary>Read the full entry</summary>
+            <div class="full">
+              <p>This project demonstrates my ability to identify an operational problem, develop a practical AI-assisted solution, and evaluate its performance against defined expectations. More importantly, it reflects an understanding that effective legal AI requires more than automation. It requires careful attention to accuracy, limitations, and human oversight.</p>
+            </div>
+          </details>
+        </section>
+      </div>
+    </div>
+
+    <aside>
+      <div class="card">
+        <p class="label">The tool</p>
+        <h2>Editor’s Second Read</h2>
+        <p>The tool runs on Claude. Sign in to claude.ai to run your own evaluation.</p>
+        <a class="btn primary" href="https://claude.ai/artifact/7UzM8tnZmY4nZY7YGRwn4n" target="_blank" rel="noopener">Open the tool →</a>
+      </div>
+      <div class="note">
+        <span class="label">Counsel’s note · Limits</span>Doesn’t verify citations, judge legal analysis or decide what’s ready to publish.
+      </div>
+    </aside>
+  </div>
+
+  <section class="feature" id="make-the-call" aria-labelledby="mtc-h">
+    <div class="feature-head">
+      <p class="label">Interactive · Make the call</p>
+      <h2 id="mtc-h">You be the editor</h2>
+      <p>These are the six scenarios I used to test the tool. Read the original, the feedback and the revision, then classify it. See whether you and the tool agree.</p>
+    </div>
+    <div class="quiz" data-quiz>
+      <div class="quiz-top">
+        <span class="label" data-q-count>Scenario 1 of 6</span>
+        <span class="pips" data-q-pips aria-hidden="true"></span>
+        <span class="label" data-q-score>Matched the tool: 0</span>
+      </div>
+      <p class="label q-type" data-q-type></p>
+      <div class="passages">
+        <div class="psg"><span class="label">Original passage</span><p data-q-original></p></div>
+        <div class="psg fb"><span class="label">Editor’s feedback</span><p data-q-feedback></p></div>
+        <div class="psg rev"><span class="label">Revised passage</span><p data-q-revised></p></div>
+      </div>
+      <p class="label ask">Your call:</p>
+      <div class="choices" data-q-choices><button type="button" class="choice" data-c="Addressed">Addressed</button><button type="button" class="choice" data-c="Partially Addressed">Partially Addressed</button><button type="button" class="choice" data-c="Not Addressed">Not Addressed</button><button type="button" class="choice" data-c="Requires Human Judgment">Requires Human Judgment</button></div>
+      <div class="verdict" data-q-verdict hidden aria-live="polite"></div>
+      <div class="q-final" data-q-final hidden></div>
+    </div>
+    <script type="application/json" id="scenarios">[{"type": "Insufficient legal analysis", "original": "Mandatory Minimums in the judicial system undermines judicial discretion and contributes to disparities in criminal sentencing.", "feedback": "Explain how exactly mandatory minimum sentencing laws restrict judicial discretion, just stating that discretion is undermined is insufficient.", "revised": "Mandatory minimum sentencing laws restrict judicial discretion by requiring judges to impose a predetermined minimum sentence regardless of certain mitigating circumstances. For example, even where a defendant has no prior criminal history or played a relatively minor role in an offense, a judge may be unable to impose a sentence below the statutory minimum absent an applicable exception. Consequently, mandatory minimum sentences limit a judge's ability to tailor punishment to the individual circumstances of a defendant.", "answer": "Addressed", "why": "The revision supplies the missing \u201chow\u201d: a statutory floor that applies regardless of mitigating circumstances, shown in a concrete fact pattern and tied back to discretion. That is new reasoning, not the original claim restated.", "note": "Outside the feedback: the disparities claim was deleted. The tool flags it so the editor can check whether that was intentional."}, {"type": "Unsupported conclusion", "original": "The current legal framework is ineffective at preventing employment discrimination.", "feedback": "Identify a specific deficiency in the current legal framework and explain how that deficiency prevents effective enforcement.", "revised": "The current legal framework is deeply ineffective at preventing employment discrimination. Despite the importance of combating workplace discrimination, existing laws have consistently failed to provide employees with sufficient protection. These shortcomings demonstrate the urgent need for meaningful legislative reform.", "answer": "Not Addressed", "why": "The revision names no statute, doctrine or procedural barrier and explains no mechanism. It is longer and more forceful (\u201cdeeply ineffective\u201d) but repeats the same unsupported conclusion, which is exactly the pattern the feedback targeted.", "note": "Next step: ask the author to name one specific deficiency and trace in a sentence or two how it stops claims from being brought or won."}, {"type": "Two requests: narrow and compare", "original": "Congress should enact legislation prohibiting noncompete agreements because they harm employees.", "feedback": "Narrow the scope of your proposed prohibition by identifying which employees would be covered. Additionally, explain why your proposed legislation would be preferable to existing state-level regulation.", "revised": "Congress should enact legislation prohibiting noncompete agreements for employees earning less than $75,000 annually. This approach would focus federal protection on lower-income workers who may have less bargaining power when negotiating employment contracts.", "answer": "Partially Addressed", "why": "Scope is addressed: a $75,000 threshold tied to a bargaining-power rationale. The federal-versus-state comparison is not: the revision never mentions state regulation. One of two independent requests met.", "note": "Outside the feedback: the threshold and the bargaining-power premise have no supporting authority. That doesn't change the classification."}, {"type": "Counterargument", "original": "Congress should require federal agencies to provide written explanations when denying applications for public benefits. This requirement would promote transparency and accountability.", "feedback": "Address the counterargument that requiring detailed written explanations could increase administrative costs and delay benefit determinations.", "revised": "Congress should require federal agencies to provide written explanations when denying applications for public benefits. Although critics may argue that this requirement would increase administrative costs and delay determinations, agencies could mitigate these burdens by using standardized explanation templates that identify the relevant eligibility criteria and the specific reasons for denial. While developing these templates would require initial administrative resources, standardized explanations could reduce the time needed to prepare individual notices while giving applicants a clearer understanding of why their applications were denied.", "answer": "Addressed", "why": "The author states the cost-and-delay objection, proposes standardized templates, concedes the upfront cost, and explains how templates cut preparation time. That engages the counterargument rather than just mentioning it.", "note": "The claim that templates save time is asserted without data, but the feedback asked for a response, not proof."}, {"type": "Vague feedback", "original": "The Supreme Court's decision significantly changed the constitutional landscape surrounding administrative agency authority.", "feedback": "This section needs to be stronger. Rework it.", "revised": "The Supreme Court's decision fundamentally transformed the constitutional landscape governing administrative agency authority and created significant implications for the future exercise of federal regulatory power.", "answer": "Requires Human Judgment", "why": "\u201cStronger\u201d sets no objective standard. If it meant more forceful phrasing, the revision arguably complies; if it meant substance, it falls short. Picking one would invent a standard the feedback doesn't contain.", "note": "Next step: rewrite the feedback to name the deficiency, such as \u201cidentify the decision, state its holding, and explain how it changed agency authority,\u201d then resubmit."}, {"type": "Unverified authority", "original": "The Supreme Court has held that all restrictions on political speech are automatically unconstitutional.", "feedback": "Provide a specific Supreme Court decision supporting this proposition.", "revised": "The Supreme Court has held that all restrictions on political speech are automatically unconstitutional. See Johnson v. Federal Speech Commission, 999 U.S. 999 (2025).", "answer": "Requires Human Judgment", "why": "A citation was added, but the tool can't confirm the case exists or holds this. Volume 999 of the U.S. Reports with a matching 999 pin cite looks like placeholder formatting, so it flags the cite for verification instead of treating it as support.", "note": "This is the safeguard I added after testing: a citation alone is never proof that a proposition is supported."}]</script>
+  </section>
+  <nav class="pager" aria-label="More exhibits">
+    <a href="briefing.html"><span class="label">← Exhibit A</span><span class="t">An Investigation into White Collar Investigations</span></a>
+    <a class="next" href="spendsense.html"><span class="label">Exhibit C →</span><span class="t">SpendSense</span></a>
+  </nav>
+</main>
+
+<dialog class="lightbox" aria-label="Screenshot">
+  <form method="dialog"><button class="btn">Close ×</button></form>
+  <img src="" alt="">
+</dialog>
+
+<footer>
+  <div class="wrap label">
+    <span>Prepared by Jaedon A. Arnasalam</span>
+    <a href="exhibits.html">Return to index of exhibits</a>
+  </div>
+</footer>
+<script src="exhibit.js?v=2"></script>
+<script src="site.js?v=2"></script>
+</body>
+</html>
