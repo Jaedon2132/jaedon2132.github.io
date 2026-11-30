@@ -660,3 +660,33 @@ dialog.lightbox .btn { background: var(--paper); }
   .viewer { padding: 6px; }
   .viewer iframe { height: 60vh; }
 }
+
+/* ---------- Safari fix: never let a screenshot widen its folder ----------
+   Safari sizes a 100%-wide image inside a flex/grid item at its natural
+   width (1600px), pushing the folders off the page. Let items shrink. */
+.exhibits { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 820px) { .exhibits { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.folder, .folder .shot, .folder .body { min-width: 0; }
+@media (min-width: 820px) {
+  .folder.lead .shot { flex: 1.35 1 0%; }
+  .folder.lead .body { flex: 1 1 0%; }
+}
+.calc, .calc-in, .fld, .money, .passages, .psg, .layout > *, .archive, .viewer { min-width: 0; }
+
+/* ---------- Safari phone fixes ---------- */
+/* nothing may ever widen the page sideways (clip keeps sticky elements working) */
+html, body { overflow-x: clip; }
+/* a gentler stamp landing that stays inside its card */
+@keyframes thump {
+  0%   { opacity: 0; transform: rotate(var(--r)) scale(1.5); }
+  60%  { opacity: var(--o, 1); transform: rotate(var(--r)) scale(.94); }
+  80%  { transform: rotate(var(--r)) scale(1.03); }
+  100% { opacity: var(--o, 1); transform: rotate(var(--r)) scale(1); }
+}
+/* name sheet on phones: headshot and stamp share the row without spilling */
+@media (max-width: 640px) {
+  .sheet { grid-template-columns: minmax(0, 1fr); }
+  .sheet-side { min-width: 0; gap: 12px; }
+  .sheet .filed { flex: 0 1 auto; min-width: 0; font-size: .6rem; letter-spacing: .1em; padding: 5px 8px; white-space: normal; }
+  .headshot { width: 96px; flex: none; }
+}
